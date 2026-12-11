@@ -1,4 +1,4 @@
-# Semantic Search in Articles using NLP
+# Semantic Search in Movie Plots using NLP
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@
 
 ## Introduction
 
-This project aims to develop a semantic search pipeline for extracting relevant keywords from English articles and evaluating different models for text similarity. The LSI machine learning model achieved a Mean Average Precision (MAP) of 87%. Additionally, a pretrained deep learning model (LaBSE) was utilized for comparison.
+This project aims to develop a semantic search pipeline for extracting relevant keywords from English movie plots and evaluating different models for text similarity. The LSI model reached a Mean Average Precision (MAP) at 5 of 87.5% (0.8750), the figure the notebook prints. Additionally, a pretrained deep learning model (LaBSE) was utilized for comparison.
 
 ## Data Description
 
@@ -96,8 +96,8 @@ I learned to preprocess textual data, build feature extraction models, and imple
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/elsayedelmandoh/LSI-LaBSE-semantic-search-widebot.git
-   cd LSI-LaBSE-semantic-search-widebot
+   git clone https://github.com/elsayedelmandoh/semantic-search-lsi-labse.git
+   cd semantic-search-lsi-labse
    ```
    
 ## Contributing
